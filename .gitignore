@@ -1,3 +1,7 @@
 .DS_Store
+.vscode
 input.txt
 inputs/
+dist-newstyle/
+**/day*.txt
+**/temp.txt
